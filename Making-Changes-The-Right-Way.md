@@ -19,6 +19,7 @@ git stash pop
 This will move your changes into the correct branch.
 
 ## 3. Commit the Changes
+`git add -u`
 `git commit -m "commit message (make this useful simple summary of what you changed)"`
 
 ## 4. Merging or Rebasing
